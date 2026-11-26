@@ -25,3 +25,13 @@ A lightweight Python script designed to quickly calculate your GPA directly on a
 ## Usage
 1. Run `main.py` in the Python app on your TI-84 Plus CE Python calculator.
 2. Follow the on-screen prompts to enter your grades and calculate your GPA.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=zw1124%2Fgpa-calculator&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zw1124/gpa-calculator&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zw1124/gpa-calculator&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zw1124/gpa-calculator&type=date&legend=top-left" />
+ </picture>
+</a>
